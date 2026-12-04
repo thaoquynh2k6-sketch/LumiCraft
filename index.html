@@ -294,7 +294,7 @@
     }
 
     /* ===========================================
-       TẦNG 1: HERO BANNER (CHUYỂN SLIDE CSS THUẦN)
+       TẦNG 1: HERO BANNER (21:9 TRÊN PC)
     =========================================== */
     .hero-slider {
       position: relative;
@@ -532,7 +532,7 @@
     }
 
     /* ===========================================
-       TẦNG 2.5: THẺ BỘ SƯU TẬP
+       TẦNG 2.5: THẺ BỘ SƯU TẬP (CHUẨN HÓA 4:3)
     =========================================== */
     .catalog-showcase {
       background: #FFFFFF;
@@ -593,20 +593,17 @@
 
     .showcase-thumb {
       width: 100%;
-      aspect-ratio: 1 / 1;
-      background: #FFFFFF;
+      aspect-ratio: 4 / 3;
+      background: #FFF5F1;
       border-bottom: 1px solid #F5E6E0;
-      display: flex;
-      align-items: center;
-      justify-content: center;
       overflow: hidden;
     }
 
     .showcase-thumb img {
       width: 100%;
       height: 100%;
-      object-fit: contain;
-      padding: 14px;
+      object-fit: cover;
+      display: block;
       transition: transform 0.35s ease;
     }
 
@@ -642,7 +639,7 @@
     }
 
     /* ===========================================
-       TẦNG 3: SPOTLIGHT TỰ PHỐI CHARM
+       TẦNG 3: SPOTLIGHT TỰ PHỐI CHARM (CHUẨN HÓA 4:3)
     =========================================== */
     .workshop-banner {
       display: grid;
@@ -694,7 +691,7 @@
     }
 
     /* ===========================================
-       TẦNG 4: GIỚI THIỆU THƯƠNG HIỆU
+       TẦNG 4: GIỚI THIỆU THƯƠNG HIỆU (CHUẨN HÓA 4:3)
     =========================================== */
     .story-banner {
       display: grid;
@@ -711,7 +708,7 @@
 
     .story-photo {
       width: 100%;
-      aspect-ratio: 16 / 10;
+      aspect-ratio: 4 / 3;
       border-radius: 18px;
       overflow: hidden;
     }
@@ -764,7 +761,7 @@
     }
 
     /* ===========================================
-       TẦNG 5: CẨM NANG & BLOG
+       TẦNG 5: CẨM NANG & BLOG (CHUẨN HÓA 4:3)
     =========================================== */
     .blog-wrap {
       margin-bottom: 0;
@@ -824,7 +821,7 @@
 
     .blog-pic {
       width: 100%;
-      aspect-ratio: 16 / 10;
+      aspect-ratio: 4 / 3;
       overflow: hidden;
       background: #FFF0EB;
     }
