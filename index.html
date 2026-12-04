@@ -45,7 +45,7 @@
   <meta name="twitter:description" content="Phụ kiện vòng tay thủ công, phone charm hạt cườm và tự thiết kế charm theo yêu cầu tại Hà Nội.">
   <meta name="twitter:image" content="https://lh3.googleusercontent.com/d/1uXE80M-emRXu6A-XfKcMAjiSySQ9f0SF=w1200">
 
-<!-- ==================== SCHEMA MARKUP (JSON-LD) ==================== -->
+  <!-- ==================== SCHEMA MARKUP (JSON-LD) ==================== -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -88,13 +88,7 @@
         "openingHoursSpecification": {
           "@type": "OpeningHoursSpecification",
           "dayOfWeek": [
-            "Monday",
-            "Tuesday",
-            "Wednesday",
-            "Thursday",
-            "Friday",
-            "Saturday",
-            "Sunday"
+            "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"
           ],
           "opens": "09:00",
           "closes": "21:30"
@@ -917,7 +911,7 @@
        TẦNG 6: CẨM NANG & BLOG (CHUẨN HÓA 4:3)
     =========================================== */
     .blog-wrap {
-      margin-bottom: 52px;
+      margin-bottom: 56px;
     }
 
     .blog-heading-box {
@@ -1024,85 +1018,6 @@
       display: inline-flex;
       align-items: center;
       gap: 4px;
-    }
-
-    /* ===========================================
-       TẦNG 6.5: CÂU HỎI THƯỜNG GẶP (FAQ CHUẨN SEO)
-    =========================================== */
-    .faq-section {
-      background: #FFF9F6;
-      border: 1.5px solid #EED8CF;
-      border-radius: 24px;
-      padding: 32px;
-      margin-bottom: 56px;
-    }
-
-    .faq-section h2 {
-      font-family: 'Comfortaa', cursive;
-      font-size: clamp(20px, 2.4vw, 25px);
-      font-weight: 800;
-      color: #40241A;
-      margin-bottom: 6px;
-    }
-
-    .faq-section > p {
-      font-size: 15px;
-      color: #6E493D;
-      margin-bottom: 18px;
-    }
-
-    .faq-list {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    .faq-item {
-      background: #FFFFFF;
-      border: 1.5px solid #F3DDD5;
-      border-radius: 14px;
-      overflow: hidden;
-    }
-
-    .faq-item[open] {
-      border-color: #DFBCB0;
-    }
-
-    .faq-question {
-      list-style: none;
-      cursor: pointer;
-      padding: 15px 18px;
-      font-family: 'Comfortaa', cursive;
-      font-size: 15px;
-      font-weight: 800;
-      color: #40241A;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-    }
-
-    .faq-question::-webkit-details-marker {
-      display: none;
-    }
-
-    .faq-icon {
-      font-size: 18px;
-      color: #C85848;
-      transition: transform 0.22s ease;
-      flex-shrink: 0;
-    }
-
-    .faq-item[open] .faq-icon {
-      transform: rotate(45deg);
-    }
-
-    .faq-answer {
-      padding: 12px 18px 16px;
-      font-size: 14.5px;
-      line-height: 1.65;
-      color: #58392E;
-      border-top: 1px dashed #F2DCD4;
     }
 
     /* ===========================================
@@ -1373,7 +1288,7 @@
         grid-template-columns: 1fr;
         gap: 14px;
       }
-      .catalog-showcase, .faq-section {
+      .catalog-showcase {
         padding: 20px 18px;
       }
       .showcase-grid {
@@ -1713,45 +1628,6 @@
 
         <div style="text-align: center;">
           <a href="blog.html" class="btn-outline" title="Xem toàn bộ bài viết chia sẻ từ LumiCraft">Xem tất cả bài viết ➔</a>
-        </div>
-      </section>
-
-      <!-- TẦNG 6.5: CÂU HỎI THƯỜNG GẶP (FAQ CHUẨN SEO + HỖ TRỢ KHÁCH HÀNG) -->
-      <section class="faq-section" aria-labelledby="heading-faq">
-        <span class="pill-tag">Hỏi Đáp Nhanh</span>
-        <h2 id="heading-faq">Câu Hỏi Thường Gặp Về Vòng Tay Handmade &amp; Tự Phối Charm</h2>
-        <p>Giải đáp nhanh những thắc mắc phổ biến khi đặt phụ kiện thủ công tại LumiCraft Studio.</p>
-
-        <div class="faq-list">
-          <details class="faq-item" open>
-            <summary class="faq-question">
-              <span>1. Làm sao để tự thiết kế vòng tay hoặc phone charm tại LumiCraft?</span>
-              <span class="faq-icon">+</span>
-            </summary>
-            <div class="faq-answer">
-              Bạn chỉ cần truy cập trang <a href="chon-charm.html" style="color:#A93322; font-weight:800;">Chọn Charm</a>, chọn loại phụ kiện (vòng tay dây sáp hoặc dây treo điện thoại), chọn màu dây, kết hợp các hạt charm yêu thích và ghi chú số đo cổ tay. LumiCraft sẽ đan thủ công theo đúng bản phối của bạn.
-            </div>
-          </details>
-
-          <details class="faq-item">
-            <summary class="faq-question">
-              <span>2. Cách đo size cổ tay tại nhà để đặt vòng vừa vặn như thế nào?</span>
-              <span class="faq-icon">+</span>
-            </summary>
-            <div class="faq-answer">
-              Bạn dùng một sợi chỉ hoặc mảnh giấy nhỏ quấn sát quanh cổ tay, đánh dấu điểm giao nhau rồi đo chiều dài trên thước kẻ (cm). Các mẫu vòng dây sáp tại LumiCraft đều có nút rút điều chỉnh linh hoạt. Bạn có thể xem hướng dẫn chi tiết tại <a href="blog1.html" style="color:#A93322; font-weight:800;">cẩm nang đo size cổ tay</a>.
-            </div>
-          </details>
-
-          <details class="faq-item">
-            <summary class="faq-question">
-              <span>3. LumiCraft có nhận gói quà tặng kèm thiệp viết tay không?</span>
-              <span class="faq-icon">+</span>
-            </summary>
-            <div class="faq-answer">
-              Tất cả sản phẩm vòng tay handmade, phone charm, đồ len móc và vương miện gửi đi đều được đóng gói chỉn chu trong hộp quà xinh xắn, sẵn sàng làm quà tặng bạn thân và người thương.
-            </div>
-          </details>
         </div>
       </section>
 
