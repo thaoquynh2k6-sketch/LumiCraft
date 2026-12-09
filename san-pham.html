@@ -468,6 +468,47 @@
       z-index: 2;
     }
 
+    /* ===== Thẻ LUMI GLOWEEN (Blind Box): ánh sáng tím dạ quang ===== */
+    .product-card.is-gloween {
+      border-color: #CDBBEF;
+      box-shadow: 0 6px 22px -8px rgba(120, 80, 220, 0.35);
+    }
+    .product-card.is-gloween:hover {
+      border-color: #A98BE0;
+      box-shadow: 0 14px 34px -8px rgba(120, 80, 220, 0.5), 0 0 0 3px rgba(201, 167, 255, 0.2);
+    }
+    .is-gloween .product-thumb {
+      background: radial-gradient(100% 90% at 50% 30%, #2B2057 0%, #14102A 80%);
+      border-bottom-color: #2E2750;
+    }
+    .is-gloween .product-thumb::before,
+    .is-gloween .product-thumb::after {
+      content: "";
+      position: absolute;
+      border-radius: 50%;
+      background: #E4D4FF;
+      box-shadow: 0 0 8px 2px rgba(201, 167, 255, 0.85);
+      z-index: 2;
+      pointer-events: none;
+      animation: glTwinkle 3s ease-in-out infinite;
+    }
+    .is-gloween .product-thumb::before { width: 4px; height: 4px; top: 22%; right: 16%; }
+    .is-gloween .product-thumb::after { width: 3px; height: 3px; bottom: 20%; left: 14%; animation-delay: 1.2s; }
+    .is-gloween .product-tag {
+      color: #4A2F8F;
+      background: rgba(241, 234, 252, 0.96);
+      border-color: #CDBBEF;
+      box-shadow: 0 0 12px rgba(201, 167, 255, 0.55);
+    }
+    #sec-blind-box .category-header h2::after { content: " 🎃"; }
+    @keyframes glTwinkle {
+      0%, 100% { opacity: 0.25; transform: scale(0.7); }
+      50% { opacity: 1; transform: scale(1.25); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .is-gloween .product-thumb::before, .is-gloween .product-thumb::after { animation: none; }
+    }
+
     .product-details {
       padding: 18px 16px;
       display: flex;
@@ -845,6 +886,7 @@
     <div class="catalog-controls">
       <div class="category-tabs">
         <button class="cat-btn active" data-cat="all" onclick="scrollToCategory('all', this)">Tất Cả Mẫu</button>
+        <button class="cat-btn" data-cat="blind-box" onclick="scrollToCategory('blind-box', this)">Blind Box (1)</button>
         <button class="cat-btn" data-cat="vong-tay" onclick="scrollToCategory('vong-tay', this)">Vòng Tay (21)</button>
         <button class="cat-btn" data-cat="phone-charm" onclick="scrollToCategory('phone-charm', this)">Phone Charm (6)</button>
         <button class="cat-btn" data-cat="do-len-moc" onclick="scrollToCategory('do-len-moc', this)">Đồ Len Móc (1)</button>
@@ -966,6 +1008,7 @@
   const FB_FANPAGE_URL = "https://www.facebook.com/profile.php?id=61594591964097";
 
   const categoriesDef = [
+    { id: 'blind-box', title: 'Blind Box', desc: 'Hộp mù handmade theo bộ sưu tập: mỗi hộp là một bất ngờ, có cả mẫu Secret hiếm' },
     { id: 'vong-tay', title: 'Vòng Tay', desc: 'Vòng tay thắt nút macrame phối hạt pha lê, charm gốm và charm bạc thủ công', initialLimit: 8 },
     { id: 'phone-charm', title: 'Phone Charm', desc: 'Dây treo điện thoại đan tay kết hợp charm hoa bướm, trăng sao xinh xắn' },
     { id: 'do-len-moc', title: 'Đồ Len Móc', desc: 'Móc khóa len đan móc tay tỉ mỉ từ len cotton mịn mát' },
@@ -978,6 +1021,7 @@
 
   // Lưu ý: Ảnh tách nền PNG dùng tham số =w800-rw (giữ nguyên kênh trong suốt) thay vì =w800 (bị Google ép sang JPEG nền đen)
   const products = [
+    { id: 100, category: 'blind-box', tag: 'Dự án học phần', title: 'LUMI GLOWEEN Blind Box Dạ Quang', desc: 'Hộp mù handmade bộ sưu tập Halloween: mỗi hộp là một bất ngờ dạ quang, sáng dịu khi tắt đèn. Có 4 mẫu thường và 1 mẫu Secret hiếm. Dự án học phần Marketing số.', img: 'https://lh3.googleusercontent.com/d/1veQGaaJsc5UOyJdOe6eLJtnLcVQQhlEw=w800', rotate: 0, link: 'lumi-gloween.html', linkText: 'Xem chi tiết sản phẩm' },
     { id: 101, category: 'vong-tay', tag: 'Best Seller', title: 'Vòng Tay Hoa Hồng Phấn', desc: 'Dây sáp kem đan tay phối charm hoa 5 cánh hồng pastel, hạt bướm hồng đào và lá xanh trong.', img: 'https://lh3.googleusercontent.com/d/13n8-d8WmwabdB4sL_zeV-Q8g4b-qCahe=w800-rw', rotate: 0 },
     { id: 102, category: 'vong-tay', tag: 'Ocean Breeze', title: 'Vòng Tay Sao Biển Xanh', desc: 'Dây sáp kem phối charm sao biển nâu, hoa xanh biển nhạt và hạt cườm sắc màu biển cả.', img: 'https://lh3.googleusercontent.com/d/1X3OuWZrQuwAYMMEZq_tVbqW8MIC6s42L=w800-rw', rotate: 0 },
     { id: 103, category: 'vong-tay', tag: 'Vibrant Pop', title: 'Vòng Tay Hoa Nắng & Sao', desc: 'Sự kết hợp nổi bật giữa hoa vàng tươi, hoa xanh cobalt, ngôi sao trong và charm sao bạc.', img: 'https://lh3.googleusercontent.com/d/15oWXdA9oTLNBBfqdY-BFILI8TAMdfjJT=w800-rw', rotate: 0 },
@@ -1057,7 +1101,7 @@
 
             <div class="products-grid">
               ${visibleProducts.map(p => `
-                <div class="product-card">
+                <div class="product-card${p.category === 'blind-box' ? ' is-gloween' : ''}">
                   <div class="product-thumb">
                     <span class="product-tag">${p.tag}</span>
                     <img src="${p.img}" alt="${p.title}" loading="lazy" decoding="async" style="--rot: ${p.rotate || 0}deg;">
@@ -1066,8 +1110,8 @@
                     <div class="product-title">${p.title}</div>
                     <p class="product-desc">${p.desc}</p>
                     <div class="product-bottom">
-                      <a href="${FB_FANPAGE_URL}" target="_blank" rel="noopener noreferrer" class="btn-fb-link">
-                        <span>Xem trên Facebook</span>
+                      <a href="${p.link || FB_FANPAGE_URL}" ${p.link ? '' : 'target="_blank" rel="noopener noreferrer"'} class="btn-fb-link">
+                        <span>${p.linkText || 'Xem trên Facebook'}</span>
                       </a>
                     </div>
                   </div>
